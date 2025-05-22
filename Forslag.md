@@ -1,19 +1,3 @@
-Opret bruger til Marianne
-
-OK. 
-
----
-
-Fritekstsøgning medfører "Internal Server Error" eller "500 Server Error"
-
-Prøv f.eks at skrive ”Mackie’s”, så fremkommer fejlen straks.
-
-https://aarhusarkivet.openaws.dk/search?q=Mackie%27s
-
-Phillip
-
-Dennis: Som eksisterende aarhusarkiv
-
 ---
 
 Jeg har fundet følgende fejl på årstalsberegningen:

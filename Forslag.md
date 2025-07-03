@@ -375,3 +375,11 @@ på denne side:
 gøres til et aktivt link man kan klikke på? Det er mere brugervenligt i mine øjne.
 
 Det samme gælder i øvrigt andre lignende links på AA, hvis I støder på dem hen ad vejen
+
+---
+
+Når man på AarhusArkivet sorterer efter fx billeder taget efter en specifik dato virker det forvirrende, at søgningen nogle gange viser billeder sorteret efter ”senest opdateret”. Specifik data sættes i dato-feltet (Dennis). 
+
+Kan man ikke gå ud fra, at hvis en søgning indeholder filter med en specifik fra-dato, vil brugeren (mig) altid gerne se billederne i kronologisk rækkefølge.
+
+Janne Marie.

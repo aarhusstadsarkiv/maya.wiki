@@ -383,3 +383,18 @@ Når man på AarhusArkivet sorterer efter fx billeder taget efter en specifik da
 Kan man ikke gå ud fra, at hvis en søgning indeholder filter med en specifik fra-dato, vil brugeren (mig) altid gerne se billederne i kronologisk rækkefølge.
 
 Janne Marie.
+
+---
+
+Jeg tror muligvis, at jeg allerede har indgivet dette ønske.
+
+MEN
+
+Jeg kunne rigtig godt tænke mig, at der ved en søgning på AarhusArkivet på dropdownlisten fremgår, hvilken type entitet, der er tale om.
+
+Ved vedhæftede eksempel kan man eksempelvis ikke se om der er tale om organisationen Infanterikaserne eller stedangivelsen Infanterikasernen.
+Og ja, der er forskel. Bygningerne blev brugt til andre formål efter soldaterne rømmede bygningerne, men de blev stadig omtalt som kasernen, ligesom vi har arkivalier med soldater fra kasernen, der er på øvelse og lignende væk fra kasernen.
+
+Det kunne også være rart, hvis det på dropdownlisten fremgik, at Infanterikasernen er et synonym for Høegh-Guldbergs Gades Kaserne.
+
+Det gør det, når man søger på aarhusiana.

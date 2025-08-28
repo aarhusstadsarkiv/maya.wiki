@@ -1,5 +1,15 @@
 ---
 
+Her kommer URL til min dateringsproblematik
+
+https://www.aarhusarkivet.dk/search?q=%22Domkirken+Jubil%C3%A6um+%28750+%C3%A5r%29%22
+
+Janne Marie
+
+Dennis: Dette er et problem med søgemaskinen. Hør med Claus,når problemet dukker op igen. 
+
+---
+
 Jeg har fundet følgende fejl på årstalsberegningen:
 
 På resultatsiden fremgår det som om vi er i år 7000,  8000 osv. Der skulle formentlig have stået år 700 eller år 800 i stedet. Heller ikke 0800 vil være god.

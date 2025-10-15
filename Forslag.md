@@ -400,4 +400,17 @@ Ved en søgning kunne det være en mulighed at man kunne vælge om man ville sø
 Christian
 ---
 
+Et lille forslag til AarhusArkivet 😊
+
+
+Jeg fandt tilfældigvis over denne registrering:
+
+[Novra - Ecstasy | AarhusArkivet](https://www.aarhusarkivet.dk/records/000316156?search=302)
+
+Jeg tænker at det ville brugbart hvis man kunne søge i alle de navne, der står under Beskrivelsesdata. Ellers er de jo lidt svære at finde
+
+Christian 
+
+---
+
 

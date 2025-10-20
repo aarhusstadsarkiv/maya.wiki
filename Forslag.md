@@ -413,4 +413,18 @@ Christian
 
 ---
 
+Jeg vil på AarhusArkivet gerne søge efter alle registreringer med ordet Giber
+
+Jeg skal søge efter ting med Giber Å, men da denne både kan omtales som Giberaa, Giber Aa, Giberen, Giber Å etc, vil jeg bare gerne have Giber.
+
+Problemet er at vores søgemaskine umiddelbart også tager diverse resultater med Gips med – også selvom jeg søger med ”” rundet om Giber.
+
+https://www.aarhusarkivet.dk/search?size=100&sort=date_from&view=grid&direction=asc&q=%22Giber%22
+
+What to do?
+
+Janne Marie. 
+
+--- 
+
 
